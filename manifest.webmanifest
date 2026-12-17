@@ -1,0 +1,19 @@
+{
+ "name": "알림 정리함 — 알림을 붙여넣으면 오늘 할 일만",
+ "short_name": "알림 정리함",
+ "description": "문자·앱 알림을 붙여넣으면 결제·일정·배송·보안·광고로 나누고 오늘 할 일을 순서까지 정합니다. 금액·D-day·운송장 자동 추출, 100% 기기 안에서.",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F5F3EC",
+ "theme_color": "#0E6B57",
+ "categories": ["productivity", "utilities", "lifestyle"],
+ "icons": [
+  { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+  { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+ ]
+}
